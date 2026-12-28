@@ -1,109 +1,61 @@
 # NATIONAL NEWS INTELLIGENCE
 ### Intelligent Information Retrieval for National News
 
-<p align="center">
-  <b>Smart News Search and Retrieval System</b>
-</p>
+## Overview
 
----
+**National News Intelligence** adalah aplikasi pencarian berita berbasis web yang dirancang untuk membantu pengguna menemukan artikel berita Kompas TV kategori Nasional secara cepat dan relevan.
 
-## About The Project
+Aplikasi ini menggunakan teknologi Information Retrieval dengan mengintegrasikan metode TF-IDF, Cosine Similarity, dan BM25 untuk menganalisis kesesuaian antara kata kunci pencarian dengan isi artikel. Setiap hasil pencarian disusun berdasarkan tingkat relevansi sehingga pengguna dapat memperoleh informasi yang paling sesuai dengan kebutuhan.
 
-**National News Intelligence** merupakan aplikasi pencarian dan temu kembali informasi berbasis web yang dikembangkan untuk menemukan artikel berita Kompas TV kategori Nasional berdasarkan relevansi kata kunci pencarian.
+Dengan antarmuka yang interaktif dan informatif, aplikasi ini memberikan pengalaman pencarian berita yang lebih terstruktur, efisien, dan mudah digunakan.
 
-Sistem ini mengimplementasikan tiga metode Information Retrieval, yaitu **TF-IDF, Cosine Similarity, dan BM25** untuk menganalisis relevansi dan menghasilkan pemeringkatan dokumen secara sistematis.
+## Main Features
 
-Melalui aplikasi ini, pengguna dapat melakukan pencarian berita, mengeksplorasi koleksi artikel, serta membandingkan hasil pencarian dari berbagai metode.
+### 1. News Search
+Fitur utama untuk mencari artikel berita berdasarkan kata kunci atau topik tertentu. Sistem akan menampilkan artikel yang memiliki keterkaitan dengan pencarian pengguna.
 
-## Key Features
+### 2. TF-IDF Search
+Menyediakan pencarian berdasarkan pembobotan kata untuk mengidentifikasi istilah penting dalam dokumen berita.
 
-- **Intelligent News Search** — Pencarian artikel berdasarkan kata kunci.
-- **TF-IDF Retrieval** — Pembobotan kata berdasarkan karakteristik dokumen.
-- **Cosine Similarity** — Pengukuran kemiripan query dengan dokumen.
-- **BM25 Ranking** — Pemeringkatan dokumen berdasarkan relevansi.
-- **Method Comparison** — Perbandingan hasil pencarian dari ketiga algoritma.
-- **News Exploration** — Eksplorasi koleksi artikel berita.
-- **Interactive Dashboard** — Visualisasi informasi dan hasil pencarian.
+### 3. Cosine Similarity Search
+Mengukur tingkat kemiripan antara kata kunci pencarian dan dokumen berita untuk menentukan relevansi artikel.
 
-## Models & Algorithms
+### 4. BM25 Search
+Menggunakan algoritma pemeringkatan untuk menemukan dokumen yang paling relevan dengan mempertimbangkan frekuensi istilah dan panjang dokumen.
 
-### 1. TF-IDF (Term Frequency–Inverse Document Frequency)
+### 5. Search Comparison
+Menyajikan perbandingan hasil pencarian dari TF-IDF, Cosine Similarity, dan BM25 sehingga karakteristik masing-masing metode dapat diamati.
 
-Metode pembobotan kata untuk mengukur tingkat kepentingan suatu istilah dalam dokumen berdasarkan frekuensi kemunculannya.
+### 6. News Collection
+Menampilkan koleksi artikel berita yang menjadi sumber informasi dalam sistem, termasuk judul, isi, dan tautan artikel.
 
-### 2. Cosine Similarity
+### 7. Search Analytics
+Menyediakan informasi analisis pencarian untuk membantu memahami hasil temu kembali informasi dan distribusi dokumen.
 
-Metode pengukuran kemiripan antara query pencarian dan dokumen berdasarkan sudut antara dua vektor.
+## Search Methods
 
-### 3. BM25 (Best Matching 25)
+Aplikasi mengintegrasikan tiga pendekatan utama:
 
-Algoritma pemeringkatan dokumen yang mempertimbangkan frekuensi istilah, panjang dokumen, dan distribusi kata dalam koleksi dokumen.
+- **TF-IDF:** Menghitung bobot kepentingan istilah dalam dokumen.
+- **Cosine Similarity:** Mengukur kemiripan antara query dan dokumen.
+- **BM25:** Menghitung skor relevansi untuk menghasilkan urutan dokumen pencarian.
 
-## System Workflow
+Ketiga metode tersebut digunakan untuk menghasilkan dan membandingkan pemeringkatan artikel berdasarkan kata kunci yang dimasukkan pengguna.
 
-1. News Data Collection
-2. Text Preprocessing
-3. Document Representation
-4. Query Processing
-5. Information Retrieval
-6. Relevance Scoring
-7. Document Ranking
-8. Search Results Presentation
+## Application Objectives
 
-## Technology Stack
+- Mempermudah pencarian informasi dari kumpulan berita nasional.
+- Menyediakan hasil pencarian berdasarkan relevansi dokumen.
+- Membandingkan hasil temu kembali informasi menggunakan beberapa algoritma.
+- Menyajikan informasi berita melalui antarmuka yang interaktif.
+- Menerapkan konsep Information Retrieval dalam pengembangan aplikasi berbasis web.
 
-| Technology | Function |
-|---|---|
-| Python | Programming Language |
-| Streamlit | Web Application |
-| Pandas | Data Processing |
-| NumPy | Numerical Computation |
-| Scikit-learn | TF-IDF & Cosine Similarity |
-| Rank-BM25 | BM25 Retrieval |
-| CSS | User Interface Design |
+## Data Source
 
-## Dataset
+Sumber informasi aplikasi berasal dari kumpulan artikel berita **Kompas TV kategori Nasional**. Data artikel mencakup judul, tautan, isi berita, identitas dokumen, dan tanggal pengumpulan data.
 
-Sistem menggunakan kumpulan artikel berita Kompas TV kategori Nasional sebagai sumber data pencarian.
-
-Informasi yang terdapat dalam dataset meliputi:
-
-- `doc_id` — Identitas dokumen.
-- `title` — Judul artikel berita.
-- `url` — Tautan sumber artikel.
-- `content` — Isi artikel berita.
-- `crawl_date` — Tanggal pengumpulan data.
-
-## Research Objectives
-
-- Mengembangkan sistem temu kembali informasi pada artikel berita.
-- Mengimplementasikan metode TF-IDF, Cosine Similarity, dan BM25.
-- Menganalisis relevansi hasil pencarian berdasarkan query pengguna.
-- Membandingkan karakteristik hasil pemeringkatan dari setiap metode.
-- Mengembangkan aplikasi pencarian berita yang interaktif dan informatif.
-
-## Future Development
-
-- Pengembangan semantic search.
-- Penambahan koleksi dokumen berita.
-- Implementasi evaluasi Precision@K, Recall@K, dan MAP.
-- Pengembangan visualisasi analisis pencarian.
-- Integrasi model Natural Language Processing.
-
-## Author
-
-**Bintang Nazwar**
-
-Informatics Engineering  
-Universitas Muhammadiyah Malang
-
-## License
-
-Developed for academic and educational purposes.
-
----
 
 <p align="center">
   <b>NATIONAL NEWS INTELLIGENCE</b><br>
-  Intelligent Search. Relevant Information. Better Discovery.
+  <i>Discover Relevant News, Retrieve Information Smarter.</i>
 </p>
