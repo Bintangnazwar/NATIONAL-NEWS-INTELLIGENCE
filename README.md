@@ -1,6 +1,14 @@
 # NATIONAL NEWS INTELLIGENCE
 ### Intelligent Information Retrieval for National News
 
+## Live Demo
+
+Aplikasi National News Intelligence dapat diakses secara online melalui tautan berikut:
+
+**[Open National News Intelligence](https://national-news-intelligence-ihqqwz6qlqgehwfzukt2ha.streamlit.app/)**
+
+Explore the application and experience intelligent news retrieval in real time.
+
 ## Overview
 
 **National News Intelligence** adalah aplikasi pencarian berita berbasis web yang dirancang untuk membantu pengguna menemukan artikel berita Kompas TV kategori Nasional secara cepat dan relevan.
